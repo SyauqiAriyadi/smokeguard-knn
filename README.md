@@ -59,7 +59,7 @@ Hasil yang stabil dan terverifikasi:
 | File | Keterangan |
 |---|---|
 | [`SmokeGuard_KNN.ipynb`](SmokeGuard_KNN.ipynb) | Program utama (Python, Google Colab): data, preprocessing, pencarian k, evaluasi, validasi tambahan, dan analisis prediksi salah |
-| [`smoke_detection_bersih.csv`](smoke_detection_iot.csv) | 5.000 data hasil preprocessing |
+| [`smoke_detection_iot.csv`](smoke_detection_iot.csv) | 5.000 data hasil preprocessing |
 | [`kasus_uji_manual.csv`](kasus_uji_manual.csv) | 8 sampel (6 data latih dan 2 data uji) untuk perhitungan manual |
 | [`Hitungan_Manual_kNN.xlsx`](Hitungan_Manual_kNN.xlsx) | Perhitungan manual di spreadsheet: μ dan σ, nilai z, jarak Euclidean, dan voting k = 3 |
 | [`requirements.txt`](requirements.txt) | Daftar library |
