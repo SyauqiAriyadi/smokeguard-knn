@@ -135,7 +135,7 @@ Cara membacanya:
 - **TVOC 300 sampai 900 ppb:** wilayah abu-abu tempat kedua kelas saling tumpang tindih. Di sinilah model paling sering salah menebak: semua 14 alarm palsu di data uji ber-TVOC di bawah 200 ppb, dan 7 dari 8 kebakaran yang terlewat ber-TVOC di bawah 300 ppb.
 - Suhu, eCO2, dan PM2.5 tidak cukup untuk memutuskan sendirian. Model memakai kelima sensor sekaligus lewat jarak Euclidean.
 
-## ⚠️ Batasan
+## Batasan
 
 - Data berasal dari skenario percobaan dan belum diuji dengan sensor di lingkungan nyata.
 - Pembagian data acak bisa membuat akurasi terlalu optimis, karena sampel dari sesi rekaman yang sama dapat masuk ke data latih dan data uji sekaligus.
