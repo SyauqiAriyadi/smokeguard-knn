@@ -6,7 +6,7 @@
 
 Tugas Besar Kecerdasan Buatan, Semester Ganjil 2026/2027 (Pembelajaran Mesin untuk Pengenalan Pola)
 
-[Buka di Google Colab](https://colab.research.google.com/github/USERNAME/smokeguard-knn/blob/main/SmokeGuard_KNN.ipynb)
+[Buka di Google Colab](https://colab.research.google.com/drive/1JTWXP9mheDV6qiLEYDL4EX5Bd1LSEOJX?usp=sharing).
 
 </div>
 
