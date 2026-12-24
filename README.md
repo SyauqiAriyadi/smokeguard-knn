@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🔥 SmokeGuard
+# SmokeGuard
 
 **Deteksi dini kebakaran dari data sensor IoT dengan k-Nearest Neighbor**
 
@@ -12,7 +12,7 @@ Tugas Besar Kecerdasan Buatan, Semester Ganjil 2026/2027 (Pembelajaran Mesin unt
 
 ---
 
-## 📌 Ringkasan
+## Ringkasan
 
 SmokeGuard menerima lima nilai sensor (suhu, kelembapan, TVOC, eCO2, dan PM2.5) lalu memutuskan apakah **alarm kebakaran harus menyala (1)** atau kondisi masih **normal (0)**. Modelnya adalah k-Nearest Neighbor dengan k = 3, dilatih pada 5.000 sampel dari Smoke Detection Dataset.
 
@@ -24,7 +24,7 @@ SmokeGuard menerima lima nilai sensor (suhu, kelembapan, TVOC, eCO2, dan PM2.5) 
 | **Label** | Fire Alarm (1 = alarm, 0 = normal) |
 | **Metrik utama** | Recall kelas alarm, karena kebakaran yang terlewat jauh lebih berbahaya daripada alarm palsu |
 
-## 📊 Hasil
+## Hasil
 
 Dievaluasi pada 1.000 data uji (seed 42):
 
@@ -43,7 +43,7 @@ Hasil yang stabil dan terverifikasi:
 - **k-NN buatan sendiri** (`knn_scratch`) menghasilkan prediksi identik dengan scikit-learn pada seluruh data uji
 - **Kesalahan:** 22 dari 1.000 data (14 alarm palsu dan 8 kebakaran terlewat), terkumpul di wilayah TVOC rendah
 
-## 🔬 Alur Kerja
+## Alur Kerja
 
 1. Dataset mentah (62.630 baris, 16 kolom)
 2. Pilih 5 fitur dan 1 label, buang 10 kolom lain, hapus 5 baris duplikat
@@ -54,7 +54,7 @@ Hasil yang stabil dan terverifikasi:
 7. Latih k-NN dan evaluasi pada data uji
 8. Validasi tambahan: baseline, 5 seed, k-NN dari nol, analisis prediksi salah, dan kasus uji manual
 
-## 📁 Isi Repository
+## Isi Repository
 
 | File | Keterangan |
 |---|---|
@@ -65,7 +65,7 @@ Hasil yang stabil dan terverifikasi:
 | [`requirements.txt`](requirements.txt) | Daftar library |
 | [`README.md`](README.md) | Dokumen ini |
 
-## 🚀 Cara Menjalankan
+## Cara Menjalankan
 
 ### Opsi 1: Google Colab (disarankan)
 
@@ -84,7 +84,7 @@ jupyter notebook SmokeGuard_KNN.ipynb
 
 Letakkan `smoke_detection_iot.csv` di folder yang sama dengan notebook sebelum menjalankannya.
 
-## 🗂️ Dataset
+## Dataset
 
 Data berasal dari **Smoke Detection Dataset** di Kaggle: [kaggle.com/datasets/deepcontractor/smoke-detection-dataset](https://www.kaggle.com/datasets/deepcontractor/smoke-detection-dataset).
 
@@ -92,7 +92,7 @@ Data berasal dari **Smoke Detection Dataset** di Kaggle: [kaggle.com/datasets/de
 - 44.757 data alarm (71,5%) dan 17.873 data normal (28,5%)
 - Dataset mentah **tidak disertakan** di repository ini. Unduh lewat tombol **Download** di halaman dataset (perlu login Kaggle), lalu ekstrak file `smoke_detection_iot.csv`.
 
-## 🌡️ Penjelasan Sensor
+## Penjelasan Sensor
 
 | Sensor | Satuan | Arti | Hubungannya dengan kebakaran |
 |---|---|---|---|
@@ -102,7 +102,7 @@ Data berasal dari **Smoke Detection Dataset** di Kaggle: [kaggle.com/datasets/de
 | **eCO2** | ppm | *Equivalent CO2*, perkiraan kadar karbon dioksida yang dihitung dari gas organik, bukan diukur langsung | Nilai terendahnya selalu 400 ppm (batas bawah sensor), baru naik pada sebagian kondisi kebakaran |
 | **PM2.5** | tidak dicantumkan di dataset | Partikel halus di udara berdiameter 2,5 µm atau lebih kecil (sekitar sepersepuluh tebal rambut) | Berasal dari asap dan jelaga, tetapi nilai tengahnya mirip antar kelas dan hanya ekstrem pada sebagian data kebakaran |
 
-## 📏 Rentang Nilai Sensor
+## Rentang Nilai Sensor
 
 ### Batas nilai di seluruh data (5.000 sampel)
 
@@ -142,7 +142,7 @@ Cara membacanya:
 - Hanya 5.000 dari 62.625 data yang dipakai supaya k-NN tetap cepat.
 - Nilai ekstrem (suhu negatif, TVOC 60.000 ppb) tidak dibuang, sehingga dapat memengaruhi normalisasi.
 
-## 📚 Referensi
+## Referensi
 
 1. deepcontractor, "Smoke Detection Dataset," Kaggle.
 2. Ayrancı dan Erkmen, "IoT-Based Fire Detection: A Comparative Study of Machine Learning Techniques," [akses terbuka](https://dergipark.org.tr/en/pub/ngumuh/article/1444349).
@@ -151,6 +151,6 @@ Cara membacanya:
 5. Jamal dkk., "Optimizing Fire Safety: Reducing False Alarms Using Advanced Machine Learning Techniques," arXiv:2503.09960, 2025, [akses terbuka](https://arxiv.org/pdf/2503.09960).
 6. F. Pedregosa dkk., "Scikit-learn: Machine Learning in Python," *Journal of Machine Learning Research*, vol. 12, 2011.
 
-## 👤 Penyusun
+## Penyusun
 
 **Achmad Syauqi Ariyadi** (101032400180)
