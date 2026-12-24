@@ -145,10 +145,10 @@ Cara membacanya:
 ## Referensi
 
 1. deepcontractor, "Smoke Detection Dataset," Kaggle.
-2. Ayrancı dan Erkmen, "IoT-Based Fire Detection: A Comparative Study of Machine Learning Techniques," [akses terbuka](https://dergipark.org.tr/en/pub/ngumuh/article/1444349).
-3. Liecero dkk., "Comparative Analysis of Four Machine Learning Algorithms for Smoke Detection Using SMOTE-Rebalanced Sensor Data," *Sinkron*, 2026, [akses terbuka](https://jurnal.polgan.ac.id/index.php/sinkron/article/view/15546).
-4. J. H. Cho, "Detection of Smoking in Indoor Environment Using Machine Learning," *Applied Sciences*, 2020, [akses terbuka](https://www.mdpi.com/2076-3417/10/24/8912).
-5. Jamal dkk., "Optimizing Fire Safety: Reducing False Alarms Using Advanced Machine Learning Techniques," arXiv:2503.09960, 2025, [akses terbuka](https://arxiv.org/pdf/2503.09960).
+2. Ayrancı dan Erkmen, "IoT-Based Fire Detection: A Comparative Study of Machine Learning Techniques," [link](https://dergipark.org.tr/en/pub/ngumuh/article/1444349).
+3. Liecero dkk., "Comparative Analysis of Four Machine Learning Algorithms for Smoke Detection Using SMOTE-Rebalanced Sensor Data," *Sinkron*, 2026, [link](https://jurnal.polgan.ac.id/index.php/sinkron/article/view/15546).
+4. J. H. Cho, "Detection of Smoking in Indoor Environment Using Machine Learning," *Applied Sciences*, 2020, [link](https://www.mdpi.com/2076-3417/10/24/8912).
+5. Jamal dkk., "Optimizing Fire Safety: Reducing False Alarms Using Advanced Machine Learning Techniques," arXiv:2503.09960, 2025, [link](https://arxiv.org/pdf/2503.09960).
 6. F. Pedregosa dkk., "Scikit-learn: Machine Learning in Python," *Journal of Machine Learning Research*, vol. 12, 2011.
 
 ## Penyusun
